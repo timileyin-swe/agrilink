@@ -35,3 +35,7 @@ While the switch is `false`, the page never asks for the file, so there is no er
 `hero.css` and `pitch.js`: the harvest film (`assets/harvest.mp4`) plays behind a page-coloured layer with the word cut out (`assets/word.svg` as a CSS mask). While you scroll the pinned stage, the layer grows (`--zoom`) until the film fills the screen, then the story panel fades in over it (`--intro-fade`). With reduced motion, save-data or 2G, the word stays still and shows the photo. On phones the word keeps its letter shape: its width follows the screen and its height follows the width.
 
 The story lines under "Our story" appear one by one as you scroll, and a few pictures, cards and leaves move at slightly different speeds (parallax). All of this runs in one animation frame in `pitch.js`, uses only transform and opacity, and is switched off with reduced motion.
+
+## Team
+
+AgriLink is a Team ARGUS project. This site's commits are by [timileyin-swe](https://github.com/timileyin-swe) and Adebisi Samuel; see the [commit history](https://github.com/timileyin-swe/agrilink/commits/main) for who changed what.
